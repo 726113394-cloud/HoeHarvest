@@ -1,0 +1,6 @@
+name: HoeHarvest
+version: '1.0.0'
+main: com.hoeharvest.HoeHarvest
+api-version: '1.20'
+authors: ['wp:1258']
+description: '锄头右键收割作物（不掉落种子/作物本体保留幼苗状态），右键清除花草杂草'

@@ -1,0 +1,12 @@
+# 锄头也是镰刀 - 配置文件
+# ScriptIrc-config-version: 1
+
+# 收割半径（以作物为中心，向四周延伸的格数）
+# 1 = 3x3, 2 = 5x5, 3 = 7x7
+harvest-radius: 1
+
+# 每次右键消耗的耐久值（0 = 不消耗耐久）
+durability-cost: 3
+
+# 是否启用收割/除草音效
+sound-enabled: true
